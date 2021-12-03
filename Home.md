@@ -1,3 +1,3 @@
 Welcome to the fg-api wiki!
 
-1. [Services](Services]
+1. [Services](Services)
