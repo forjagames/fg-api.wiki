@@ -1,1 +1,3 @@
-[Data Types](Data Types)
+# API
+
+1. [Data Types](Data-Types)
