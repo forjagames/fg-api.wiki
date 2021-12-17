@@ -1,4 +1,2 @@
-Welcome to the fg-api wiki!
-
-* [Services](Services)
-* [FG CLI](Client)
+Please visit: 
+[https://forjagames.github.io/fg-api](https://forjagames.github.io/fg-api)
